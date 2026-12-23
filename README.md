@@ -3,6 +3,8 @@
 <h1 align="center">VidShrink</h1>
 <p align="center">A simple video compressor for Windows: shrink a video to the size you want while keeping the quality.</p>
 
+> **VidShrink is not open source. All rights reserved.** You need the owner's written permission before you use, share or sell it. To ask, [open an issue](https://github.com/unknownleaves/vidshrink/issues). See [LICENSE](LICENSE).
+
 
 Shrinks videos to a size you choose (for example **1 GB → 500 MB**) while keeping as much quality as possible.
 
@@ -49,7 +51,7 @@ Double-click **`Create Desktop Shortcut.bat`**. It adds a **VidShrink** shortcut
 
 ## Make a standalone .exe (optional)
 
-Double-click **`Build EXE.bat`**. You'll get `dist\VidShrink.exe`, with the VidShrink icon, which runs without Python installed, so you can share it. Afterwards, run `Create Desktop Shortcut.bat` again so your shortcut opens the .exe.
+Double-click **`Build EXE.bat`**. You'll get `dist\VidShrink.exe`, with the VidShrink icon, which runs without Python installed. Afterwards, run `Create Desktop Shortcut.bat` again so your shortcut opens the .exe.
 
 The icon source is `vidshrink.svg`. `vidshrink.ico` contains all the Windows sizes (16–256 px).
 
@@ -97,3 +99,7 @@ Everyone running VidShrink is offered the update the next time they open it. The
 | `vidshrink_core.py` | The engine: probing, CPU/GPU encoding, FFmpeg setup, self-updates. `VERSION` lives here. |
 | `tests/smoke_gui.py` | The Windows UI test the release workflow runs |
 | `install.ps1` | The one-line installer |
+
+## Licence
+
+Copyright © 2026 unknownleaves. All rights reserved. VidShrink is proprietary software. Using, copying, changing, sharing or selling it needs the owner's written permission, and unauthorised use may lead to legal action: see [LICENSE](LICENSE). Third-party components keep their own licences.
